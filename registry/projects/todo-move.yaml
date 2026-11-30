@@ -22,3 +22,4 @@ spec:
     gateway: true
     tunnel: true
   customerAccess: open
+  stake: sandbox
