@@ -10,7 +10,12 @@ spec:
   status: active
   environments:
   - name: prod
-  apps: []
+  apps:
+  - name: akane
+    type: fullstack
+    repoURL: https://github.com/3-Istor/akane
+    hostnames:
+      prod: akane-akane.3istor.com
   features:
     gatus: true
     offhoursGuard: true
