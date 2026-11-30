@@ -16,3 +16,4 @@ spec:
     offhoursGuard: true
     gateway: true
     tunnel: true
+  stake: sandbox
