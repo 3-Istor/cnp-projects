@@ -16,6 +16,9 @@ spec:
     repoURL: https://github.com/3-Istor/akane
     hostnames:
       prod: akane-akane.3istor.com
+  - name: akane-nuit
+    type: agent
+    repoURL: https://github.com/3-Istor/akane
   features:
     gatus: true
     offhoursGuard: true
@@ -30,3 +33,18 @@ spec:
     - claude-haiku-5-5
     webSearch: false
     dailyTokenBudget: 300000
+    agents:
+    - name: akane-nuit
+      owner: brian.perret
+      models:
+      - claude-haiku-5-5
+      - claude-sonnet-5-5
+      dailyTokenBudget: 200000
+      tools:
+      - akane__list_learners
+      - akane__get_learner_digest
+      - akane__save_plan
+      isolation: gvisor
+      callers: []
+      calls: []
+      status: active
