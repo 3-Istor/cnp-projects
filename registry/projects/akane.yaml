@@ -30,7 +30,6 @@ spec:
     enabled: true
     models:
     - claude-sonnet-5-5
-    - claude-haiku-5-5
     webSearch: false
     dailyTokenBudget: 300000
     agents:
