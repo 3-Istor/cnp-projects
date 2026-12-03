@@ -37,3 +37,7 @@ spec:
     models: []
     webSearch: false
     dailyTokenBudget: 1000000
+    apps:
+    - name: optispace
+      enabled: true
+      dailyTokenBudget: 20000
