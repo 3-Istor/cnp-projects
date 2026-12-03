@@ -22,3 +22,10 @@ spec:
     gateway: true
     tunnel: true
   customerAccess: open
+  stake: demo
+  ai:
+    enabled: true
+    models:
+    - claude-sonnet-5-5
+    webSearch: false
+    dailyTokenBudget: 300000
