@@ -31,3 +31,9 @@ spec:
     tunnel: true
   customerAccess: companies
   deletionProtection: true
+  stake: standard
+  ai:
+    enabled: true
+    models: []
+    webSearch: false
+    dailyTokenBudget: 1000000
