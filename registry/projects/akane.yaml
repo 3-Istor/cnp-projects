@@ -36,7 +36,6 @@ spec:
     - name: akane-nuit
       owner: brian.perret
       models:
-      - claude-haiku-5-5
       - claude-sonnet-5-5
       dailyTokenBudget: 200000
       tools:
